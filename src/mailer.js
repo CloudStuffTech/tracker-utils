@@ -70,7 +70,6 @@ class Mailer {
 				html: emailHtmlContent
 			};
 
-			this._logMessage(body);
 			await this.mailgun.messages.create(this.config.domain, mailOptions);
 			return true;
 		} catch (error) {
